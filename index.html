@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>JUNIOR SPORT</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* ===== RESET ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: #f4f6f9;
+            color: #2c3e50;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background: white;
+            padding: 20px;
+            text-align: center;
+            font-weight: 600;
+            letter-spacing: 2px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        /* ===== FILTROS ===== */
+        .filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin: 30px 10px;
+        }
+
+        .filters button {
+            padding: 8px 16px;
+            border-radius: 20px;
+            border: 1px solid #ddd;
+            background: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .filters button.active,
+        .filters button:hover {
+            background: black;
+            color: white;
+        }
+
+        /* ===== GRID ===== */
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 10px;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        /* ===== CARD ===== */
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.06);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+
+        .price {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .card button {
+            padding: 6px 14px;
+            border-radius: 6px;
+            border: 1px solid #333;
+            background: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .card button:hover {
+            background: black;
+            color: white;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            margin-top: 40px;
+            padding: 20px;
+            text-align: center;
+            font-size: 14px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    JUNIOR SPORT
+</header>
+
+<section class="filters">
+    <button class="active">Todos</button>
+    <button>Viajes</button>
+    <button>Mochilas</button>
+    <button>Maletas</button>
+    <button>Bolsas</button>
+    <button>Hombre</button>
+    <button>Mujer</button>
+    <button>Niña</button>
+    <button>Niño</button>
+</section>
+
+<main class="container">
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Bolsa+T60" alt="">
+        <h3>Bolsa Deportiva T60</h3>
+        <div class="price">$ 14,00</div>
+        <button>Ver producto</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Maleta+23kg" alt="">
+        <h3>Maleta Viajera 23 KILOS</h3>
+        <div class="price">$ 38,00</div>
+        <button>Ver producto</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Maleta+10kg" alt="">
+        <h3>Maleta Viajera 10 KILOS</h3>
+        <div class="price">$ 38,00</div>
+        <button>Ver producto</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Bolsa+BOBO" alt="">
+        <h3>Bolsa BOBO</h3>
+        <div class="price">$ 14,00</div>
+        <button>Ver producto</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Loncheras" alt="">
+        <h3>Loncheras Térmicas</h3>
+        <div class="price">$ 12,00</div>
+        <button>Ver producto</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Cartera" alt="">
+        <h3>Cartera Café</h3>
+        <div class="price">$ 22,00</div>
+        <button>Ver producto</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Markison" alt="">
+        <h3>Markison</h3>
+        <div class="price">$ 24,00</div>
+        <button>Ver producto</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300x200?text=Catesigo" alt="">
+        <h3>Catesigo</h3>
+        <div class="price">$ 24,00</div>
+        <button>Ver producto</button>
+    </div>
+
+</main>
+
+<footer>
+    © 2026 JUNIOR SPORT · Todos los derechos reservados
+</footer>
+
+</body>
+</html>
